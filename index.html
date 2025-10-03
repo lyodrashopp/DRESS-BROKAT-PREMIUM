@@ -3,1041 +3,772 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Thick-Soled Flip-Flops Sandals For Women's - Promo Terbatas!</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>DRESS BROKAT PREMIUM - Lunara Dress Kondangan Mewah</title>
+    <meta name="description" content="Dress Kondangan brokat Premium Terbaru Lunara Dress Gamis Pesta Mewah Matt ceruty Babydoll Mix Tille Luxury. Harga Diskon Rp279.000 dari Rp578.000">
+    <meta name="keywords" content="dress brokat, dress kondangan, gamis pesta, dress muslimah, fashion wanita">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Vanta.js -->
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --teal-dark: #004d4d;
+            --teal-light: #009688;
+            --gold: #d4af37;
+            --cream: #f5f5dc;
+            --white: #ffffff;
         }
-
+        
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
+            font-family: 'Source Sans Pro', sans-serif;
             overflow-x: hidden;
         }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
+        
+        .font-lato {
+            font-family: 'Lato', sans-serif;
         }
-
-        /* Floating Stats */
-        .floating-stats {
-            position: fixed;
-            top: 20px;
-            left: 20px;
-            z-index: 1000;
+        
+        .hero-bg {
+            background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal-light) 100%);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--gold) 0%, #fff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, #f4d03f 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+        }
+        
+        .testimonial-card {
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            padding: 15px;
-            border-radius: 15px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            animation: float 3s ease-in-out infinite;
-        }
-
-        .stat-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 8px;
-            font-size: 12px;
-        }
-
-        .stat-item:last-child {
-            margin-bottom: 0;
-        }
-
-        .stat-icon {
-            width: 20px;
-            height: 20px;
-            margin-right: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .viewers-dot {
-            width: 8px;
-            height: 8px;
-            background: #22c55e;
-            border-radius: 50%;
-            animation: pulse 2s infinite;
-        }
-
-        .stock-bar {
-            width: 12px;
-            height: 12px;
-            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
-            border-radius: 2px;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1.5" fill="white" opacity="0.05"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
-            opacity: 0.3;
-        }
-
-        .hero-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-            position: relative;
-            z-index: 2;
-        }
-
-        .hero-text {
-            color: white;
-        }
-
-        .hero-badge {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(10px);
-            padding: 8px 20px;
-            border-radius: 50px;
-            font-size: 14px;
-            font-weight: 500;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            animation: slideInLeft 1s ease-out;
-        }
-
-        .hero-title {
-            font-size: 3.5rem;
-            font-weight: 700;
-            line-height: 1.2;
-            margin-bottom: 20px;
-            animation: slideInLeft 1s ease-out 0.2s both;
-        }
-
-        .hero-subtitle {
-            font-size: 1.3rem;
-            opacity: 0.9;
-            margin-bottom: 30px;
-            animation: slideInLeft 1s ease-out 0.4s both;
-        }
-
-        .hero-image {
-            position: relative;
-            animation: slideInRight 1s ease-out 0.6s both;
-        }
-
-        .hero-product-img {
-            width: 100%;
-            max-width: 500px;
-            height: auto;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease;
-        }
-
-        .hero-product-img:hover {
-            transform: scale(1.05) rotate(2deg);
-        }
-
-        /* Price Banner */
-        .price-banner {
-            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
-            padding: 20px;
-            border-radius: 15px;
-            text-align: center;
-            margin: 40px 0;
-            position: relative;
-            overflow: hidden;
-            animation: slideInUp 1s ease-out 0.8s both;
-        }
-
-        .price-banner::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: repeating-linear-gradient(
-                45deg,
-                transparent,
-                transparent 10px,
-                rgba(255, 255, 255, 0.1) 10px,
-                rgba(255, 255, 255, 0.1) 20px
-            );
-            animation: shimmer 3s linear infinite;
-        }
-
-        .price-content {
-            position: relative;
-            z-index: 2;
-        }
-
-        .price-old {
-            font-size: 1.5rem;
-            text-decoration: line-through;
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 5px;
-        }
-
-        .price-new {
-            font-size: 3rem;
-            font-weight: 700;
-            color: white;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-        }
-
-        .price-save {
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(10px);
-            padding: 8px 15px;
-            border-radius: 50px;
-            font-size: 14px;
-            font-weight: 600;
-            color: white;
-            display: inline-block;
-            margin-top: 10px;
-        }
-
-        /* CTA Button */
-        .cta-button {
-            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
-            color: white;
-            padding: 18px 40px;
-            border: none;
-            border-radius: 50px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            text-align: center;
-            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+            border: 1px solid rgba(0, 77, 77, 0.1);
             transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
         }
-
-        .cta-button::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-            transition: left 0.5s;
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 77, 77, 0.15);
         }
-
-        .cta-button:hover::before {
-            left: 100%;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.6);
-        }
-
-        /* Countdown Timer */
-        .countdown-section {
-            background: #1a1a1a;
-            color: white;
-            padding: 60px 0;
-            text-align: center;
-        }
-
-        .countdown-title {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 20px;
-            color: #ff6b6b;
-        }
-
-        .countdown-timer {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin: 40px 0;
-            flex-wrap: wrap;
-        }
-
-        .countdown-item {
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            padding: 20px;
-            border-radius: 15px;
-            min-width: 100px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-        }
-
-        .countdown-number {
-            font-size: 3rem;
-            font-weight: 700;
-            display: block;
-        }
-
-        .countdown-label {
-            font-size: 14px;
-            opacity: 0.8;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* Problem Solution Section */
-        .problem-solution {
-            padding: 100px 0;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 60px;
-            color: #333;
-        }
-
-        .problem-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
-            margin-bottom: 80px;
-        }
-
-        .problem-card, .solution-card {
-            background: white;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-
-        .problem-card:hover, .solution-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .problem-icon, .solution-icon {
-            font-size: 3rem;
-            margin-bottom: 20px;
-        }
-
-        .problem-icon {
-            color: #ff6b6b;
-        }
-
-        .solution-icon {
-            color: #22c55e;
-        }
-
-        /* Features Section */
-        .features {
-            padding: 100px 0;
-            background: white;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-        }
-
-        .feature-card {
-            text-align: center;
-            padding: 30px;
-            border-radius: 15px;
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            color: white;
-            transition: transform 0.3s ease;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .feature-icon {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
-
-        /* Product Gallery */
-        .gallery {
-            padding: 100px 0;
-            background: #f8f9fa;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .gallery-item {
-            position: relative;
-            border-radius: 15px;
-            overflow: hidden;
-            cursor: pointer;
-            transition: transform 0.3s ease;
-        }
-
-        .gallery-item:hover {
-            transform: scale(1.05);
-        }
-
-        .gallery-img {
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-        }
-
-        /* Modal */
-        .modal {
-            display: none;
+        
+        .social-proof-popup {
             position: fixed;
-            z-index: 9999;
-            left: 0;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            transform: translateX(400px);
+            transition: transform 0.5s ease;
+            max-width: 320px;
+        }
+        
+        .social-proof-popup.show {
+            transform: translateX(0);
+        }
+        
+        .lightbox {
+            position: fixed;
             top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
             background: rgba(0, 0, 0, 0.9);
-            backdrop-filter: blur(10px);
+            display: none;
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
         }
-
-        .modal-content {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
+        
+        .lightbox img {
             max-width: 90%;
             max-height: 90%;
-        }
-
-        .modal-img {
-            width: 100%;
-            height: auto;
             border-radius: 10px;
         }
-
-        .modal-close {
+        
+        .lightbox-close {
             position: absolute;
-            top: 15px;
-            right: 25px;
+            top: 20px;
+            right: 40px;
             color: white;
-            font-size: 35px;
-            font-weight: bold;
+            font-size: 30px;
             cursor: pointer;
         }
-
-        /* Testimonials */
-        .testimonials {
-            padding: 100px 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+        
+        .carousel-container {
+            overflow: hidden;
+            position: relative;
         }
-
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .testimonial-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            padding: 30px;
-            border-radius: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-        }
-
-        .testimonial-stars {
-            color: #ffd93d;
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-        }
-
-        .testimonial-text {
-            font-style: italic;
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-
-        .testimonial-author {
-            font-weight: 600;
+        
+        .carousel-track {
             display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .carousel-slide {
+            flex: 0 0 100%;
+            padding: 0 10px;
+        }
+        
+        @media (min-width: 768px) {
+            .carousel-slide {
+                flex: 0 0 50%;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .carousel-slide {
+                flex: 0 0 33.333%;
+            }
+        }
+        
+        .size-table {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(5px);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .size-table th {
+            background: var(--teal-light);
+            color: white;
+            padding: 12px;
+            font-weight: 600;
+        }
+        
+        .size-table td {
+            padding: 10px;
+            border-bottom: 1px solid rgba(0, 77, 77, 0.1);
+        }
+        
+        .countdown-timer {
+            background: linear-gradient(135deg, var(--gold) 0%, #f4d03f 100%);
+            color: var(--teal-dark);
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        .vanta-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .order-form-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            border: 1px solid rgba(0, 77, 77, 0.1);
+            box-shadow: 0 20px 40px rgba(0, 77, 77, 0.1);
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-flex;
             align-items: center;
             gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
         }
-
-        /* Urgency Section */
-        .urgency {
-            background: #ff6b6b;
-            color: white;
-            padding: 60px 0;
-            text-align: center;
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
         }
-
-        .urgency-content {
-            max-width: 800px;
-            margin: 0 auto;
+        
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            animation: bounce 2s infinite;
         }
-
-        .urgency-title {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 20px;
-            animation: pulse 2s infinite;
-        }
-
-        /* Final CTA Section */
-        .final-cta {
-            background: #1a1a1a;
-            color: white;
-            padding: 100px 0;
-            text-align: center;
-        }
-
-        .final-cta-title {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 30px;
-            color: #ff6b6b;
-        }
-
-        /* Animations */
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.5; }
-        }
-
-        @keyframes slideInLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-50px);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        @keyframes slideInRight {
-            from {
-                opacity: 0;
-                transform: translateX(50px);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        @keyframes slideInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
                 transform: translateY(0);
             }
-        }
-
-        @keyframes shimmer {
-            0% { transform: translateX(-100%); }
-            100% { transform: translateX(100%); }
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 768px) {
-            .floating-stats {
-                position: relative;
-                top: auto;
-                left: auto;
-                margin: 20px auto;
-                width: fit-content;
+            40% {
+                transform: translateY(-10px);
             }
-
-            .hero-content {
-                grid-template-columns: 1fr;
-                gap: 40px;
-                text-align: center;
-            }
-
-            .hero-title {
-                font-size: 2.5rem;
-            }
-
-            .countdown-timer {
-                gap: 15px;
-            }
-
-            .countdown-item {
-                min-width: 80px;
-                padding: 15px;
-            }
-
-            .countdown-number {
-                font-size: 2rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-
-            .problem-grid, .features-grid, .testimonials-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .price-new {
-                font-size: 2rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .container {
-                padding: 0 15px;
-            }
-
-            .hero-title {
-                font-size: 2rem;
-            }
-
-            .cta-button {
-                padding: 15px 30px;
-                font-size: 1rem;
+            60% {
+                transform: translateY(-5px);
             }
         }
     </style>
 </head>
-<body>
-    <!-- Floating Stats -->
-    <div class="floating-stats">
-        <div class="stat-item">
-            <div class="stat-icon">
-                <div class="viewers-dot"></div>
+<body class="bg-gray-50">
+    <!-- Social Proof Popup -->
+    <div id="socialProofPopup" class="social-proof-popup">
+        <div class="bg-white rounded-lg shadow-lg p-4 flex items-center gap-3">
+            <img id="popupAvatar" class="w-10 h-10 rounded-full object-cover" src="" alt="">
+            <div class="flex-1">
+                <p class="text-sm font-semibold text-gray-800" id="popupName">Nama Customer</p>
+                <p class="text-xs text-gray-600" id="popupMessage">baru saja memesan DRESS BROKAT PREMIUM</p>
+                <p class="text-xs text-gray-400" id="popupTime">2 menit yang lalu</p>
             </div>
-            <span id="viewers">1,247</span> sedang melihat
-        </div>
-        <div class="stat-item">
-            <div class="stat-icon">
-                <div class="stock-bar"></div>
-            </div>
-            Stok: <span id="stock">23</span> tersisa
         </div>
     </div>
 
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightboxImage" src="" alt="">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="font-lato font-bold text-xl text-teal-800">Lunara Premium</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#product" class="text-gray-700 hover:text-teal-600 transition">Produk</a>
+                    <a href="#testimoni" class="text-gray-700 hover:text-teal-600 transition">Testimoni</a>
+                    <a href="#order" class="text-gray-700 hover:text-teal-600 transition">Pesan</a>
+                </div>
+                <button class="md:hidden" onclick="toggleMobileMenu()">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="hero-badge">
-                        <i class="fas fa-fire"></i> PROMO TERBATAS HARI INI!
-                    </div>
-                    <h1 class="hero-title">Sandal Jepit Thick-Soled Terbaru untuk Wanita</h1>
-                    <p class="hero-subtitle">Kenyamanan maksimal dengan gaya modern untuk aktivitas sehari-hari Anda</p>
+    <section class="hero-bg min-h-screen flex items-center relative">
+        <div class="vanta-bg" id="vanta-bg"></div>
+        <div class="hero-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="font-lato font-black text-4xl md:text-6xl leading-tight mb-6">
+                        DRESS BROKAT <span class="text-gradient">PREMIUM</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-4 opacity-90">
+                        Lunara Dress Kondangan Mewah
+                    </p>
+                    <p class="text-lg mb-8 opacity-80">
+                        Dress Kondangan brokat Premium Terbaru dengan bahan Ceruty babydoll Import Premium
+                    </p>
                     
-                    <div class="price-banner">
-                        <div class="price-content">
-                            <div class="price-old">Rp 261,146</div>
-                            <div class="price-new">Rp 175,400</div>
-                            <div class="price-save">HEMAT 33%!</div>
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="text-3xl font-bold text-white">
+                            <span class="line-through opacity-50">Rp578.000</span>
+                            <span class="text-yellow-400 ml-2">Rp279.000</span>
+                        </div>
+                        <div class="bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            -52%
                         </div>
                     </div>
-                    
-                    <a href="https://luna.orderonline.id/flops-sandals-womens" class="cta-button">
-                        <i class="fas fa-shopping-cart"></i> AMBIL PROMO!
-                    </a>
-                </div>
-                <div class="hero-image">
-                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7rash-m0o03lbm02z0f1@resize_w450_nl.webp" alt="New Thick-Soled Flip-Flops Sandals" class="hero-product-img">
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Countdown Timer -->
-    <section class="countdown-section">
-        <div class="container">
-            <h2 class="countdown-title">⚡ PROMO BERAKHIR DALAM ⚡</h2>
-            <div class="countdown-timer">
-                <div class="countdown-item">
-                    <span class="countdown-number" id="hours">23</span>
-                    <span class="countdown-label">Jam</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-number" id="minutes">45</span>
-                    <span class="countdown-label">Menit</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-number" id="seconds">30</span>
-                    <span class="countdown-label">Detik</span>
-                </div>
-            </div>
-            <p style="font-size: 1.2rem; opacity: 0.9;">Jangan sampai terlewat! Stok terbatas!</p>
-        </div>
-    </section>
+                    <div class="countdown-timer mb-8" id="countdown">
+                        <span id="countdownText">Promo Berakhir Dalam: 23:59:59</span>
+                    </div>
 
-    <!-- Problem & Solution -->
-    <section class="problem-solution">
-        <div class="container">
-            <h2 class="section-title">Masalah yang Sering Dihadapi Wanita</h2>
-            <div class="problem-grid">
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <i class="fas fa-exclamation-triangle"></i>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="scrollToOrder()" class="btn-primary px-8 py-4 rounded-full font-bold text-lg">
+                            Pesan Sekarang
                     </div>
-                    <h3>Sandal Tidak Nyaman</h3>
-                    <p>Sandal tipis yang membuat kaki sakit dan tidak nyaman untuk berjalan lama</p>
                 </div>
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <i class="fas fa-times-circle"></i>
+                
+                <div class="relative">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r990-lm9rh3xx9dvy23@resize_w900_nl.webp" 
+                         alt="Dress Brokat Premium" 
+                         class="rounded-2xl shadow-2xl w-full max-w-md mx-auto">
+                    <div class="absolute -bottom-4 -left-4 bg-yellow-400 text-teal-800 px-4 py-2 rounded-full font-bold">
+                        BEST SELLER
                     </div>
-                    <h3>Mudah Rusak</h3>
-                    <p>Sandal murah yang cepat putus atau rusak setelah pemakaian singkat</p>
-                </div>
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <i class="fas fa-frown"></i>
-                    </div>
-                    <h3>Tidak Stylish</h3>
-                    <p>Desain membosankan yang tidak cocok dengan outfit modern dan trendy</p>
-                </div>
-            </div>
-
-            <h2 class="section-title" style="color: #22c55e;">Solusi Terbaik untuk Anda!</h2>
-            <div class="problem-grid">
-                <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-check-circle"></i>
-                    </div>
-                    <h3>Sol Tebal & Empuk</h3>
-                    <p>Teknologi thick-soled memberikan kenyamanan maksimal untuk aktivitas sepanjang hari</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Material Premium</h3>
-                    <p>Bahan berkualitas tinggi yang tahan lama dan tidak mudah rusak</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-icon">
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <h3>Desain Modern</h3>
-                    <p>Gaya contemporary yang cocok untuk berbagai kesempatan dan outfit</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features -->
-    <section class="features">
-        <div class="container">
-            <h2 class="section-title">Keunggulan Produk</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-leaf"></i>
-                    </div>
-                    <h3>Eco-Friendly</h3>
-                    <p>Dibuat dari bahan ramah lingkungan yang aman dan sustainable</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-water"></i>
-                    </div>
-                    <h3>Anti-Slip</h3>
-                    <p>Sol anti selip memberikan keamanan ekstra saat berjalan</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-wind"></i>
-                    </div>
-                    <h3>Breathable</h3>
-                    <p>Desain terbuka memungkinkan sirkulasi udara yang baik</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-palette"></i>
-                    </div>
-                    <h3>Warna Menarik</h3>
-                    <p>Tersedia dalam berbagai pilihan warna yang trendy</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Product Gallery -->
-    <section class="gallery">
-        <div class="container">
-            <h2 class="section-title">Galeri Produk</h2>
-            <div class="gallery-grid">
-                <div class="gallery-item" onclick="openModal('https://p50nq7-d2.myshopify.com/cdn/shop/files/012228f5457347faa6df5c51a444c17b.webp')">
-                    <img src="https://p50nq7-d2.myshopify.com/cdn/shop/files/012228f5457347faa6df5c51a444c17b.webp" alt="Product Detail 1" class="gallery-img">
+    <section id="product" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-lato font-bold text-3xl md:text-4xl text-center mb-12 text-teal-800">
+                Galeri Produk
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <img src="https://cdn.orderonline.id/uploads/images_2002571759493961064.png" 
+                     alt="Dress Brokat 1" 
+                     class="w-full rounded-xl shadow-lg hover:shadow-2xl transition cursor-pointer"
+                     onclick="openLightbox(this.src)">
+                <img src="https://cdn.orderonline.id/uploads/images_1625801759495136781.png" 
+                     alt="Dress Brokat 2" 
+                     class="w-full rounded-xl shadow-lg hover:shadow-2xl transition cursor-pointer"
+                     onclick="openLightbox(this.src)">
+                <img src="https://cdn.orderonline.id/uploads/images_8733621759493961458.png" 
+                     alt="Dress Brokat 3" 
+                     class="w-full rounded-xl shadow-lg hover:shadow-2xl transition cursor-pointer"
+                     onclick="openLightbox(this.src)">
+                <img src="https://cdn.orderonline.id/uploads/images_1504431759493960971.png" 
+                     alt="Dress Brokat 4" 
+                     class="w-full rounded-xl shadow-lg hover:shadow-2xl transition cursor-pointer"
+                     onclick="openLightbox(this.src)">
+                <img src="https://cdn.orderonline.id/uploads/images_6383941759493961817.png" 
+                     alt="Dress Brokat 5" 
+                     class="w-full rounded-xl shadow-lg hover:shadow-2xl transition cursor-pointer"
+                     onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-gradient-to-br from-teal-50 to-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-lato font-bold text-3xl md:text-4xl text-center mb-12 text-teal-800">
+                Keunggulan Produk
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-lato font-bold text-xl mb-2">Bahan Premium</h3>
+                    <p class="text-gray-600">Ceruty babydoll import premium yang lembut dan nyaman</p>
                 </div>
-                <div class="gallery-item" onclick="openModal('https://p50nq7-d2.myshopify.com/cdn/shop/files/249a32c5bc9541728a3ef1991a25cf79.webp')">
-                    <img src="https://p50nq7-d2.myshopify.com/cdn/shop/files/249a32c5bc9541728a3ef1991a25cf79.webp" alt="Product Detail 2" class="gallery-img">
+                
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="heart" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-lato font-bold text-xl mb-2">Wudhu Friendly</h3>
+                    <p class="text-gray-600">Bagian tangan full karet untuk memudahkan wudhu</p>
                 </div>
-                <div class="gallery-item" onclick="openModal('https://p50nq7-d2.myshopify.com/cdn/shop/files/259c3661641e4296a5f3a47981de0d88.webp')">
-                    <img src="https://p50nq7-d2.myshopify.com/cdn/shop/files/259c3661641e4296a5f3a47981de0d88.webp" alt="Product Detail 3" class="gallery-img">
+                
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="star" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-lato font-bold text-xl mb-2">Desain Elegan</h3>
+                    <p class="text-gray-600">Aksen zipper depan dan tali pinggang untuk penampilan maksimal</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Modal -->
-    <div id="imageModal" class="modal">
-        <span class="modal-close" onclick="closeModal()">&times;</span>
-        <div class="modal-content">
-            <img id="modalImage" class="modal-img" alt="Product Image">
+    <!-- Size Guide -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-lato font-bold text-3xl md:text-4xl text-center mb-12 text-teal-800">
+                Panduan Ukuran
+            </h2>
+            
+            <div class="size-table">
+                <table class="w-full">
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>Lingkar Dada</th>
+                            <th>Panjang Dress</th>
+                            <th>Panjang Tangan</th>
+                            <th>Berat Badan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">S</td>
+                            <td>95 cm</td>
+                            <td>137 cm</td>
+                            <td>53 cm</td>
+                            <td>40-45 Kg</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">M</td>
+                            <td>100 cm</td>
+                            <td>137 cm</td>
+                            <td>54 cm</td>
+                            <td>50-55 Kg</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">L</td>
+                            <td>105 cm</td>
+                            <td>138 cm</td>
+                            <td>55 cm</td>
+                            <td>60-65 Kg</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">XL</td>
+                            <td>110 cm</td>
+                            <td>138 cm</td>
+                            <td>56 cm</td>
+                            <td>70-75 Kg</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">XXL</td>
+                            <td>115 cm</td>
+                            <td>139 cm</td>
+                            <td>57 cm</td>
+                            <td>80-85 Kg</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">XXXL</td>
+                            <td>120 cm</td>
+                            <td>140 cm</td>
+                            <td>57 cm</td>
+                            <td>90-95 Kg</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
-    </div>
+    </section>
 
     <!-- Testimonials -->
-    <section class="testimonials">
-        <div class="container">
-            <h2 class="section-title">Testimoni Pelanggan</h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Harganya worth it banget! Dibanding sandal mahal di mall, ini lebih nyaman dan awet. Udah beli 3 warna karena suka banget sama modelnya."</p>
-                    <div class="testimonial-author">
-                        <i class="fas fa-user-circle" style="font-size: 2rem;"></i>
-                        <div>
-                            <strong>Dina K.</strong><br>
-                            <small>Bandung</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Pengiriman cepat, packingnya rapi. Sandalnya empuk banget di kaki, cocok buat yang sering jalan jauh seperti saya. Terima kasih!"</p>
-                    <div class="testimonial-author">
-                        <i class="fas fa-user-circle" style="font-size: 2rem;"></i>
-                        <div>
-                            <strong>Lina S.</strong><br>
-                            <small>Yogyakarta</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Urgency Section -->
-    <section class="urgency">
-        <div class="container">
-            <div class="urgency-content">
-                <h2 class="urgency-title">🚨 STOK TERBATAS! 🚨</h2>
-                <p style="font-size: 1.3rem; margin-bottom: 20px;">
-                    Hanya tersisa <strong id="urgencyStock">23 pasang</strong> untuk promo hari ini!
-                </p>
-                <p style="font-size: 1.1rem; margin-bottom: 30px;">
-                    Jangan sampai menyesal karena kehabisan stok. Ribuan wanita sudah merasakan kenyamanannya!
-                </p>
-                <a href="https://luna.orderonline.id/flops-sandals-womens" class="cta-button">
-                    <i class="fas fa-bolt"></i> PESAN SEKARANG JUGA!
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Product Description -->
-    <section style="padding: 100px 0; background: white;">
-        <div class="container">
-            <h2 class="section-title">Deskripsi Produk</h2>
-            <div style="max-width: 800px; margin: 0 auto; text-align: left;">
-                <div style="background: #f8f9fa; padding: 40px; border-radius: 15px; margin-bottom: 40px;">
-                    <h3 style="color: #667eea; margin-bottom: 20px; font-size: 1.5rem;">Spesifikasi:</h3>
-                    <ul style="line-height: 2; font-size: 1.1rem;">
-                        <li><strong>Material:</strong> EVA Premium + Rubber Anti-Slip</li>
-                        <li><strong>Ketebalan Sol:</strong> 3.5cm (Extra Thick)</li>
-                        <li><strong>Ukuran Tersedia:</strong> 36-40</li>
-                        <li><strong>Berat:</strong> 250gr per pasang</li>
-                        <li><strong>Warna:</strong> Black, Pink, White, Blue</li>
-                        <li><strong>Garansi:</strong> 30 hari uang kembali</li>
-                    </ul>
-                </div>
-                
-                <div style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 40px; border-radius: 15px;">
-                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">Mengapa Memilih Produk Kami?</h3>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
-                        <div style="text-align: center;">
-                            <i class="fas fa-shipping-fast" style="font-size: 2rem; margin-bottom: 10px;"></i>
-                            <p><strong>Gratis Ongkir</strong><br>Ke seluruh Indonesia</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <i class="fas fa-undo" style="font-size: 2rem; margin-bottom: 10px;"></i>
-                            <p><strong>30 Hari Garansi</strong><br>Uang kembali 100%</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <i class="fas fa-certificate" style="font-size: 2rem; margin-bottom: 10px;"></i>
-                            <p><strong>Kualitas Terjamin</strong><br>Produk original</p>
-                        </div>
-                        <div style="text-align: center;">
-                            <i class="fas fa-headset" style="font-size: 2rem; margin-bottom: 10px;"></i>
-                            <p><strong>CS 24/7</strong><br>Siap membantu Anda</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Final CTA -->
-    <section class="final-cta">
-        <div class="container">
-            <h2 class="final-cta-title">Jangan Tunda Lagi!</h2>
-            <p style="font-size: 1.3rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
-                Dapatkan sandal impian Anda sekarang dengan harga spesial. Penawaran terbatas, stok terbatas!
-            </p>
-            <div style="background: linear-gradient(45deg, #ff6b6b, #ffd93d); padding: 30px; border-radius: 20px; margin: 40px 0; display: inline-block;">
-                <div style="font-size: 1.2rem; margin-bottom: 10px;">💰 HARGA NORMAL: <del>Rp 261,146</del></div>
-                <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 10px;">🔥 HARGA PROMO: Rp 175,400</div>
-                <div style="font-size: 1rem; opacity: 0.9;">⚡ Hemat Rp 85,746 (33% OFF)</div>
-            </div>
-            <br>
-            <a href="https://luna.orderonline.id/flops-sandals-womens" class="cta-button" style="font-size: 1.3rem; padding: 20px 50px;">
-                <i class="fas fa-shopping-cart"></i> AMBIL PROMO SEKARANG!
-            </a>
-            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.7;">
-                *Promo berakhir dalam <span id="finalCountdown">23:45:30</span> atau sampai stok habis
-            </p>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer style="background: #333; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p style="margin-bottom: 10px;">&copy; 2025 New Thick-Soled Flip-Flops Sandals. All rights reserved.</p>
-            <p style="font-size: 0.9rem; opacity: 0.7;">Produk berkualitas dengan harga terjangkau untuk wanita Indonesia</p>
-            <div style="margin-top: 20px;">
-                <i class="fas fa-shield-alt" style="color: #22c55e; margin-right: 5px;"></i>
-                <span style="font-size: 0.9rem;">Transaksi Aman & Terpercaya</span>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Dynamic Counters
-        function updateCounters() {
-            // Update viewers (simulate real-time)
-            const viewers = document.getElementById('viewers');
-            const currentViewers = parseInt(viewers.textContent);
-            const change = Math.floor(Math.random() * 10) - 5; // Random change between -5 to +4
-            const newViewers = Math.max(1200, Math.min(1500, currentViewers + change));
-            viewers.textContent = newViewers.toLocaleString();
-
-            // Update stock (decrease slowly)
-            const stock = document.getElementById('stock');
-            const urgencyStock = document.getElementById('urgencyStock');
-            const currentStock = parseInt(stock.textContent);
+    <section id="testimoni" class="py-20 bg-gradient-to-br from-teal-50 to-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-lato font-bold text-3xl md:text-4xl text-center mb-12 text-teal-800">
+                Testimoni Customer
+            </h2>
             
-            if (Math.random() < 0.1 && currentStock > 5) { // 10% chance to decrease
-                const newStock = currentStock - 1;
-                stock.textContent = newStock;
-                urgencyStock.textContent = newStock;
-            }
-        }
+            <div class="carousel-container">
+                <div class="carousel-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <img src="https://down-id.img.susercontent.com/file/id-11134233-7rbk8-m92evoei69oy6b_tn" 
+                                     alt="Customer" 
+                                     class="w-10 h-10 rounded-full mr-3">
+                                <div>
+                                    <h4 class="font-bold">helda.noviana74</h4>
+                                    <div class="flex">
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-3">
+                                BaGuusss pokok nya saya puas beLanja di toko ini toko yg sangat amanah sekali brokas Dress nya baGus sekaLi pokoknya toko ini memang Topp
+                            </p>
+                            <img src="https://down-id.img.susercontent.com/file/id-11134103-7r98s-lpt467jlugwu13.webp" 
+                                 alt="Review" 
+                                 class="w-20 h-20 rounded-lg object-cover cursor-pointer"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <img src="https://down-id.img.susercontent.com/file/id-11134233-7rbkc-m8fjt5a166mj5d_tn" 
+                                     alt="Customer" 
+                                     class="w-10 h-10 rounded-full mr-3">
+                                <div>
+                                    <h4 class="font-bold">rosasuwanti</h4>
+                                    <div class="flex">
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-3">
+                                Ga nyesel deh belinya super cuakep BBku 55 ambil di size M pas, pengiriman cepat
+                            </p>
+                            <img src="https://down-id.img.susercontent.com/file/id-11134103-7ras9-m1otbp8qplme97.webp" 
+                                 alt="Review" 
+                                 class="w-20 h-20 rounded-lg object-cover cursor-pointer"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <img src="https://down-id.img.susercontent.com/file/id-11134233-7ras8-m1cuac68p450cc_tn" 
+                                     alt="Customer" 
+                                     class="w-10 h-10 rounded-full mr-3">
+                                <div>
+                                    <h4 class="font-bold">alicejamilah</h4>
+                                    <div class="flex">
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-3">
+                                Keren pokonya suka nyaman dipake pengirimannya cepat banget pengemasan rapih rekomendasi deh
+                            </p>
+                            <img src="https://down-id.img.susercontent.com/file/id-11134103-7r990-ls3lddqfw3nd12.webp" 
+                                 alt="Review" 
+                                 class="w-20 h-20 rounded-lg object-cover cursor-pointer"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="carousel-slide">
+                        <div class="testimonial-card p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <img src="https://down-id.img.susercontent.com/file/c47903a428f97d2c5a1268d3dd4e73a3_tn" 
+                                     alt="Customer" 
+                                     class="w-10 h-10 rounded-full mr-3">
+                                <div>
+                                    <h4 class="font-bold">marlini</h4>
+                                    <div class="flex">
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                        <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-3">
+                                Alhamdulillah baju nya bagus banget cakep pokok nya bahan nya lembut nyaman di pakai
+                            </p>
+                            <img src="https://down-id.img.susercontent.com/file/id-11134103-7rasi-m41c7kzj53u279.webp" 
+                                 alt="Review" 
+                                 class="w-20 h-20 rounded-lg object-cover cursor-pointer"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center mt-8 gap-2">
+                <button onclick="prevSlide()" class="p-2 rounded-full bg-teal-600 text-white">
+                    <i data-feather="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button onclick="nextSlide()" class="p-2 rounded-full bg-teal-600 text-white">
+                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form -->
+    <section id="order" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-lato font-bold text-3xl md:text-4xl text-center mb-12 text-teal-800">
+                Pesan Sekarang
+            </h2>
+            
+            <div class="order-form-container p-8">
+                <!-- OrderOnline Embed -->
+                <div class="ooef">
+                    <form class="orderonline-embed-form" 
+                          data-username="luna" 
+                          data-product-slug="dress-kondangan-brokat" 
+                          data-product-id="68dfbb0c31babece390413b8" 
+                          id="oo-embed-form-dress-kondangan-brokat-890" 
+                          data-origin="orderonline">
+                        <div class="ooef-loader">
+                            <style>
+                                .ooef-loader {
+                                    visibility: hidden;
+                                    opacity: 0;
+                                    position: absolute;
+                                    left: 0;
+                                    right: 0;
+                                    top: 0;
+                                    bottom: 0;
+                                    display: flex;
+                                    justify-content: center;
+                                    align-items: center;
+                                    flex-direction: column;
+                                }
+                            </style>
+                            <div aria-live="polite" role="status">
+                                <div>Loading...</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta">
+        <button onclick="scrollToOrder()" class="btn-primary px-6 py-3 rounded-full font-bold flex items-center gap-2">
+            <i data-feather="shopping-cart" class="w-5 h-5"></i>
+            Pesan Sekarang
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Vanta.js Background
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x009688,
+            backgroundColor: 0x004d4d
+        });
 
         // Countdown Timer
-        function updateCountdown() {
-            const now = new Date().getTime();
-            const endTime = now + (24 * 60 * 60 * 1000); // 24 hours from now
-            
+        function startCountdown() {
+            let hours = 23;
+            let minutes = 59;
+            let seconds = 59;
+
             setInterval(() => {
-                const currentTime = new Date().getTime();
-                const timeLeft = endTime - currentTime;
-                
-                const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
-                
-                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
-                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
-                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
-                
-                // Update final countdown
-                const finalCountdown = document.getElementById('finalCountdown');
-                if (finalCountdown) {
-                    finalCountdown.textContent = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                seconds--;
+                if (seconds < 0) {
+                    seconds = 59;
+                    minutes--;
+                    if (minutes < 0) {
+                        minutes = 59;
+                        hours--;
+                        if (hours < 0) {
+                            hours = 23;
+                        }
+                    }
                 }
+
+                document.getElementById('countdownText').textContent = 
+                    `Promo Berakhir Dalam: ${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
             }, 1000);
         }
 
-        // Modal Functions
-        function openModal(imageSrc) {
-            const modal = document.getElementById('imageModal');
-            const modalImg = document.getElementById('modalImage');
-            modal.style.display = 'block';
-            modalImg.src = imageSrc;
-            document.body.style.overflow = 'hidden';
+        // Social Proof Popup
+        const customerNames = ['Vina', 'Dina', 'Kartika', 'Lestari', 'Putri'];
+        const cities = ['Jakarta', 'Surabaya', 'Bandung', 'Medan', 'Bekasi', 'Tangerang', 'Depok', 'Semarang'];
+        const avatars = [
+            'https://down-id.img.susercontent.com/file/id-11134004-7rask-m5z3fgkekkk6ae_tn',
+            'https://down-id.img.susercontent.com/file/id-11134004-7rasj-m5znv90rxcw2a8_tn',
+            'https://down-id.img.susercontent.com/file/id-11134004-7rasf-m5x5hbiecb6gb5_tn',
+            'https://down-id.img.susercontent.com/file/id-11134233-81ztm-mfav28ywbevg87_tn',
+            'https://down-id.img.susercontent.com/file/id-11134233-7rbk8-m7qmcmq2rp6f53_tn'
+        ];
+
+        function showSocialProof() {
+            const popup = document.getElementById('socialProofPopup');
+            const name = customerNames[Math.floor(Math.random() * customerNames.length)];
+            const city = cities[Math.floor(Math.random() * cities.length)];
+            const avatar = avatars[Math.floor(Math.random() * avatars.length)];
+            const time = Math.floor(Math.random() * 15) + 1;
+
+            document.getElementById('popupName').textContent = name;
+            document.getElementById('popupMessage').textContent = `dari ${city} baru saja memesan DRESS BROKAT PREMIUM`;
+            document.getElementById('popupTime').textContent = `${time} menit yang lalu`;
+            document.getElementById('popupAvatar').src = avatar;
+
+            popup.classList.add('show');
+            
+            setTimeout(() => {
+                popup.classList.remove('show');
+            }, 5000);
         }
 
-        function closeModal() {
-            const modal = document.getElementById('imageModal');
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto';
+        // Lightbox
+        function openLightbox(src) {
+            document.getElementById('lightboxImage').src = src;
+            document.getElementById('lightbox').style.display = 'flex';
         }
 
-        // Close modal when clicking outside
-        window.onclick = function(event) {
-            const modal = document.getElementById('imageModal');
-            if (event.target == modal) {
-                closeModal();
-            }
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
         }
 
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+        // Carousel
+        let currentSlide = 0;
+        const track = document.getElementById('testimonialTrack');
+        const slides = document.querySelectorAll('.carousel-slide');
+        
+        function updateCarousel() {
+            const slideWidth = slides[0].offsetWidth;
+            track.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+        }
 
-        // Intersection Observer for animations
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % (slides.length - 2);
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slides.length - 2) % (slides.length - 2);
+            updateCarousel();
+        }
+
+        // Auto carousel
+        setInterval(nextSlide, 5000);
+
+        // Smooth scroll
+        function scrollToOrder() {
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Mobile menu
+        function toggleMobileMenu() {
+            // Add mobile menu functionality here
+        }
+
+        // Fade in animation
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -1046,87 +777,105 @@
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    entry.target.style.animationPlayState = 'running';
+                    entry.target.classList.add('visible');
                 }
             });
         }, observerOptions);
 
-        // Observe elements for animation
-        document.querySelectorAll('.problem-card, .solution-card, .feature-card, .testimonial-card, .gallery-item').forEach(el => {
+        document.querySelectorAll('.fade-in').forEach(el => {
             observer.observe(el);
         });
 
-        // Initialize functions
-        document.addEventListener('DOMContentLoaded', function() {
-            updateCountdown();
-            updateCounters();
-            
-            // Update counters every 5-15 seconds
-            setInterval(updateCounters, Math.random() * 10000 + 5000);
-        });
+        // Initialize
+        startCountdown();
+        setInterval(showSocialProof, 8000);
 
-        // Add hover effects to CTA buttons
-        document.querySelectorAll('.cta-button').forEach(button => {
-            button.addEventListener('mouseenter', function() {
-                this.style.transform = 'translateY(-3px) scale(1.05)';
-            });
-            
-            button.addEventListener('mouseleave', function() {
-                this.style.transform = 'translateY(0) scale(1)';
-            });
-        });
+        // OrderOnline Embed
+        if (typeof xLogError != 'function') {
+            var xLogError = function(error) {
+                var req = new XMLHttpRequest();
+                var payload = JSON.stringify({ 
+                    url: document.location.href, 
+                    line: error.line, 
+                    stack: error.stack 
+                });
+                var params = 'message=' + encodeURIComponent(error.name) + 
+                           '&payload=' + encodeURIComponent(payload) + 
+                           '&type=embed&level=error';
+                req.open('POST', 'https://api.orderonline.id/log', true);
+                req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                req.send(params);
+            };
+        }
 
-        // Add click analytics (simulated)
-        document.querySelectorAll('.cta-button').forEach(button => {
-            button.addEventListener('click', function() {
-                // Simulate analytics tracking
-                console.log('CTA clicked:', this.textContent.trim());
+        try {
+            if (typeof xEmbedScript != 'function') {
+                var xEmbedScript = function() {
+                    !function(w, d, e, v, id, t, s) {
+                        if (d.getElementById(id)) return;
+                        t = d.createElement(e);
+                        t.async = !0;
+                        t.src = v;
+                        t.id = id;
+                        s = d.getElementsByTagName(e)[0];
+                        s.parentNode.insertBefore(t, s);
+                    }(window, document, 'script', 
+                      'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 
+                      'oo-embed-js');
+                };
+            }
+            
+            if (typeof xEmbedInit != 'function') {
+                var xEmbedInit = function(w, n) {
+                    if (w.ooe) return;
+                    n = w.ooe = function() {
+                        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                    };
+                    if (!w._ooe) w._ooe = n;
+                    n.push = n;
+                    n.loaded = !0;
+                    n.version = '8.0.4';
+                    n.queue = [];
+                };
+            }
+            
+            xEmbedInit(window);
+            ooe('setup', 'redirect', 'https://luna.orderonline.id');
+            ooe('init', '5f1133129d8e8e34501812c2', 
+                '68dfbb0c31babece390413b8', 
+                '68dfbb0c31babece390413b9', 
+                'oo-embed-form-dress-kondangan-brokat-890', 
+                {
+                    "mode": "page",
+                    "action": "Klik untuk pemesanan",
+                    "title": "Form Pemesanan",
+                    "triggerPixel": true,
+                    "triggerGtm": false
+                });
                 
-                // Add loading state
-                const originalText = this.innerHTML;
-                this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Memproses...';
-                this.style.pointerEvents = 'none';
-                
-                setTimeout(() => {
-                    this.innerHTML = originalText;
-                    this.style.pointerEvents = 'auto';
-                }, 1000);
-            });
-        });
+            if (!window.jQuery) {
+                !function(w, d, e, v, id, t, s) {
+                    if (d.getElementById(id)) return;
+                    t = d.createElement(e);
+                    t.async = !0;
+                    t.src = v;
+                    t.id = id;
+                    t.addEventListener('load', xEmbedScript);
+                    s = d.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t, s);
+                }(window, document, 'script', 
+                  'https://cdn.orderonline.id/js/vendor/jquery.min.js', 
+                  'oo-embed-jquery');
+            } else {
+                xEmbedScript();
+            }
+        } catch (e) {
+            xLogError(e);
+            throw e;
+        }
+
+        // Responsive
+        window.addEventListener('resize', updateCarousel);
     </script>
 </body>
-</html> fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Sandal ini benar-benar nyaman banget! Sol tebalnya bikin kaki ga sakit meskipun dipake seharian. Designnya juga kece, cocok sama outfit apapun!"</p>
-                    <div class="testimonial-author">
-                        <i class="fas fa-user-circle" style="font-size: 2rem;"></i>
-                        <div>
-                            <strong>Sari M.</strong><br>
-                            <small>Jakarta</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Kualitasnya bagus banget, udah 6 bulan pake masih awet. Anti slip nya juga oke, ga takut jatuh pas hujan. Pokoknya recommended deh!"</p>
-                    <div class="testimonial-author">
-                        <i class="fas fa-user-circle" style="font-size: 2rem;"></i>
-                        <div>
-                            <strong>Maya R.</strong><br>
-                            <small>Surabaya</small>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas
+</html>
